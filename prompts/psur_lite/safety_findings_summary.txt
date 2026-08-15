@@ -1,0 +1,13 @@
+Section: Summary of Safety Findings
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 2-3 paragraphs summarizing the safety findings for the reporting
+interval using only the figures above: cumulative case counts and
+seriousness split, the seriousness sub-criteria breakdown, the most
+frequently reported reactions overall and among serious cases, and the
+overall outcome pattern. This is a benefit-risk-neutral factual summary —
+do not characterize overall benefit-risk balance, as no benefit/efficacy
+data was supplied for this exercise.

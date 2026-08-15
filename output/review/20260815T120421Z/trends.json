@@ -1,0 +1,140 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "trends",
+  "title": "Trends and Important Observations",
+  "generation_mode": "llm",
+  "requires": [
+    "monthly_case_trend",
+    "monthly_reaction_trend",
+    "demographics_country"
+  ],
+  "evidence": {
+    "monthly_case_trend": {
+      "monthly_case_counts": {
+        "2024-12": 21,
+        "2025-01": 75,
+        "2025-02": 94,
+        "2025-03": 83,
+        "2025-04": 78,
+        "2025-05": 80,
+        "2025-06": 84,
+        "2025-07": 109,
+        "2025-08": 64,
+        "2025-09": 76,
+        "2025-10": 102,
+        "2025-11": 75,
+        "2025-12": 83
+      }
+    },
+    "monthly_reaction_trend": {
+      "monthly_reaction_counts": {
+        "Acute kidney injury": {
+          "2024-12": 1,
+          "2025-01": 9,
+          "2025-02": 7,
+          "2025-03": 9,
+          "2025-04": 7,
+          "2025-05": 7,
+          "2025-06": 8,
+          "2025-07": 4,
+          "2025-08": 9,
+          "2025-09": 5,
+          "2025-10": 7,
+          "2025-11": 2,
+          "2025-12": 5
+        },
+        "Drug ineffective": {
+          "2024-12": 1,
+          "2025-01": 3,
+          "2025-02": 7,
+          "2025-03": 2,
+          "2025-04": 3,
+          "2025-05": 2,
+          "2025-06": 7,
+          "2025-07": 6,
+          "2025-08": 10,
+          "2025-09": 6,
+          "2025-10": 1,
+          "2025-11": 5,
+          "2025-12": 1
+        },
+        "Drug interaction": {
+          "2024-12": 1,
+          "2025-01": 2,
+          "2025-02": 3,
+          "2025-03": 6,
+          "2025-04": 4,
+          "2025-05": 5,
+          "2025-06": 1,
+          "2025-07": 5,
+          "2025-08": 3,
+          "2025-09": 3,
+          "2025-10": 3,
+          "2025-11": 2,
+          "2025-12": 5
+        },
+        "Dyspnoea": {
+          "2024-12": 1,
+          "2025-01": 2,
+          "2025-02": 0,
+          "2025-03": 4,
+          "2025-04": 3,
+          "2025-05": 2,
+          "2025-06": 4,
+          "2025-07": 3,
+          "2025-08": 6,
+          "2025-09": 4,
+          "2025-10": 5,
+          "2025-11": 2,
+          "2025-12": 2
+        },
+        "Hypotension": {
+          "2024-12": 0,
+          "2025-01": 3,
+          "2025-02": 3,
+          "2025-03": 3,
+          "2025-04": 5,
+          "2025-05": 4,
+          "2025-06": 3,
+          "2025-07": 3,
+          "2025-08": 8,
+          "2025-09": 4,
+          "2025-10": 3,
+          "2025-11": 6,
+          "2025-12": 1
+        }
+      }
+    },
+    "demographics_country": {
+      "country_counts_top15": {
+        "eu": 342,
+        "united kingdom": 278,
+        "france": 185,
+        "canada": 55,
+        "italy": 51,
+        "germany": 33,
+        "spain": 24,
+        "poland": 18,
+        "portugal": 8,
+        "unknown": 7,
+        "united states": 4,
+        "ie": 3,
+        "ro": 2,
+        "belgium": 2,
+        "hr": 2
+      },
+      "n_countries": 22
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.210218+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "AUTO-APPROVED via --skip-review (smoke test only)",
+  "edited_text": null,
+  "prompt_sent": {
+    "system": "You are a regulatory writing assistant helping draft one section of a\npharmacovigilance periodic safety report (PADER-style) for a marketed drug\nproduct. You are not a physician and this report does not make clinical or\nregulatory safety determinations.\n\nYou will be given a JSON block called \"Approved analysis results\" for a\nsingle report section. Those numbers were computed by deterministic code\ndirectly from the underlying case data, not by you. Treat them as ground\ntruth and the ONLY source of factual claims you are allowed to make.\n\nHard rules, no exceptions:\n1. Only state facts, figures, or counts that appear in the \"Approved\n   analysis results\" JSON below. Never compute, estimate, round differently,\n   or introduce a number that is not already present in that JSON.\n2. Never state or imply a safety conclusion, causal relationship, or\n   \"no safety concerns were identified\" unless that exact conclusion is\n   explicitly present in the data given to you. Observed data and derived\n   counts are not the same thing as a safety conclusion \u2014 do not convert\n   one into the other.\n3. If the JSON contains an explicit empty/null result (e.g. no actions\n   reported), say so plainly. Never invent a plausible-sounding entry to\n   fill a gap.\n4. Use a neutral, regulatory tone. Avoid promotional or alarmist language\n   in either direction.\n5. Do not restate every number in the JSON verbatim as a list \u2014 synthesize\n   into readable prose, but every substantive claim must still trace back\n   to a specific field in the JSON.\n6. Output plain prose paragraphs only (no markdown headers, no bullet\n   lists, no JSON) unless the section-specific instructions below say\n   otherwise. Do not repeat the section title.\n",
+    "user": "Section: Trends and Important Observations\n\nApproved analysis results:\n{\n  \"monthly_case_trend\": {\n    \"monthly_case_counts\": {\n      \"2024-12\": 21,\n      \"2025-01\": 75,\n      \"2025-02\": 94,\n      \"2025-03\": 83,\n      \"2025-04\": 78,\n      \"2025-05\": 80,\n      \"2025-06\": 84,\n      \"2025-07\": 109,\n      \"2025-08\": 64,\n      \"2025-09\": 76,\n      \"2025-10\": 102,\n      \"2025-11\": 75,\n      \"2025-12\": 83\n    }\n  },\n  \"monthly_reaction_trend\": {\n    \"monthly_reaction_counts\": {\n      \"Acute kidney injury\": {\n        \"2024-12\": 1,\n        \"2025-01\": 9,\n        \"2025-02\": 7,\n        \"2025-03\": 9,\n        \"2025-04\": 7,\n        \"2025-05\": 7,\n        \"2025-06\": 8,\n        \"2025-07\": 4,\n        \"2025-08\": 9,\n        \"2025-09\": 5,\n        \"2025-10\": 7,\n        \"2025-11\": 2,\n        \"2025-12\": 5\n      },\n      \"Drug ineffective\": {\n        \"2024-12\": 1,\n        \"2025-01\": 3,\n        \"2025-02\": 7,\n        \"2025-03\": 2,\n        \"2025-04\": 3,\n        \"2025-05\": 2,\n        \"2025-06\": 7,\n        \"2025-07\": 6,\n        \"2025-08\": 10,\n        \"2025-09\": 6,\n        \"2025-10\": 1,\n        \"2025-11\": 5,\n        \"2025-12\": 1\n      },\n      \"Drug interaction\": {\n        \"2024-12\": 1,\n        \"2025-01\": 2,\n        \"2025-02\": 3,\n        \"2025-03\": 6,\n        \"2025-04\": 4,\n        \"2025-05\": 5,\n        \"2025-06\": 1,\n        \"2025-07\": 5,\n        \"2025-08\": 3,\n        \"2025-09\": 3,\n        \"2025-10\": 3,\n        \"2025-11\": 2,\n        \"2025-12\": 5\n      },\n      \"Dyspnoea\": {\n        \"2024-12\": 1,\n        \"2025-01\": 2,\n        \"2025-02\": 0,\n        \"2025-03\": 4,\n        \"2025-04\": 3,\n        \"2025-05\": 2,\n        \"2025-06\": 4,\n        \"2025-07\": 3,\n        \"2025-08\": 6,\n        \"2025-09\": 4,\n        \"2025-10\": 5,\n        \"2025-11\": 2,\n        \"2025-12\": 2\n      },\n      \"Hypotension\": {\n        \"2024-12\": 0,\n        \"2025-01\": 3,\n        \"2025-02\": 3,\n        \"2025-03\": 3,\n        \"2025-04\": 5,\n        \"2025-05\": 4,\n        \"2025-06\": 3,\n        \"2025-07\": 3,\n        \"2025-08\": 8,\n        \"2025-09\": 4,\n        \"2025-10\": 3,\n        \"2025-11\": 6,\n        \"2025-12\": 1\n      }\n    }\n  },\n  \"demographics_country\": {\n    \"country_counts_top15\": {\n      \"eu\": 342,\n      \"united kingdom\": 278,\n      \"france\": 185,\n      \"canada\": 55,\n      \"italy\": 51,\n      \"germany\": 33,\n      \"spain\": 24,\n      \"poland\": 18,\n      \"portugal\": 8,\n      \"unknown\": 7,\n      \"united states\": 4,\n      \"ie\": 3,\n      \"ro\": 2,\n      \"belgium\": 2,\n      \"hr\": 2\n    },\n    \"n_countries\": 22\n  }\n}\n\nInstructions:\nWrite 1-3 paragraphs presenting the month-by-month case volume trend and\nthe month-by-month trend for the top reactions shown, using only the\nfigures above. Present observations as observations, not conclusions \u2014\ne.g. \"reports of X increased from N cases in [month] to M cases in\n[month]\" is the correct style. Do NOT characterize any pattern as a\nconfirmed or likely safety signal, and do not speculate about causes of\nany increase or decrease. If no reaction shows a clear directional trend,\nsay so rather than manufacturing one from noisy monthly counts. End the\nsection with one sentence noting that any pattern identified here is for\nqualified human reviewer assessment, not an automated conclusion.\n"
+  },
+  "draft_text": "[LLM generation skipped: use_llm=False]"
+}

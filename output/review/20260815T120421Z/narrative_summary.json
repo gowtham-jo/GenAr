@@ -1,0 +1,237 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "narrative_summary",
+  "title": "Narrative Summary and Analysis",
+  "generation_mode": "llm",
+  "requires": [
+    "case_volume",
+    "seriousness_criteria_breakdown",
+    "demographics_age",
+    "demographics_sex",
+    "demographics_country",
+    "top_reactions",
+    "top_serious_reactions",
+    "outcomes",
+    "monthly_case_trend"
+  ],
+  "evidence": {
+    "case_volume": {
+      "total_cases": 1024,
+      "serious_cases": 1023,
+      "serious_cases_pct": 99.9,
+      "non_serious_cases": 1,
+      "non_serious_cases_pct": 0.1
+    },
+    "seriousness_criteria_breakdown": {
+      "death": 68,
+      "life_threatening": 105,
+      "hospitalization": 482,
+      "disabling": 44,
+      "congenital_anomaly": 7,
+      "other_medically_important": 905
+    },
+    "demographics_age": {
+      "age_group_counts": {
+        "Elderly (65-84y)": 525,
+        "Middle-aged (45-64y)": 204,
+        "Very Elderly (85y+)": 149,
+        "Unknown/Not Applicable": 93,
+        "Adult (18-44y)": 44,
+        "Pediatric (1-17y)": 9
+      }
+    },
+    "demographics_sex": {
+      "sex_counts": {
+        "female": 503,
+        "male": 493,
+        "unknown": 28
+      }
+    },
+    "demographics_country": {
+      "country_counts_top15": {
+        "eu": 342,
+        "united kingdom": 278,
+        "france": 185,
+        "canada": 55,
+        "italy": 51,
+        "germany": 33,
+        "spain": 24,
+        "poland": 18,
+        "portugal": 8,
+        "unknown": 7,
+        "united states": 4,
+        "ie": 3,
+        "ro": 2,
+        "belgium": 2,
+        "hr": 2
+      },
+      "n_countries": 22
+    },
+    "top_reactions": {
+      "top_reactions": [
+        {
+          "reaction": "Acute kidney injury",
+          "count": 80
+        },
+        {
+          "reaction": "Drug ineffective",
+          "count": 54
+        },
+        {
+          "reaction": "Hypotension",
+          "count": 46
+        },
+        {
+          "reaction": "Drug interaction",
+          "count": 43
+        },
+        {
+          "reaction": "Dyspnoea",
+          "count": 38
+        },
+        {
+          "reaction": "Bradycardia",
+          "count": 37
+        },
+        {
+          "reaction": "Dizziness",
+          "count": 36
+        },
+        {
+          "reaction": "Fatigue",
+          "count": 33
+        },
+        {
+          "reaction": "Off label use",
+          "count": 31
+        },
+        {
+          "reaction": "Fall",
+          "count": 30
+        },
+        {
+          "reaction": "Diarrhoea",
+          "count": 30
+        },
+        {
+          "reaction": "Condition aggravated",
+          "count": 27
+        },
+        {
+          "reaction": "Hypokalaemia",
+          "count": 27
+        },
+        {
+          "reaction": "Medication error",
+          "count": 25
+        },
+        {
+          "reaction": "Asthenia",
+          "count": 25
+        }
+      ]
+    },
+    "top_serious_reactions": {
+      "top_serious_reactions": [
+        {
+          "reaction": "Acute kidney injury",
+          "count": 80
+        },
+        {
+          "reaction": "Drug ineffective",
+          "count": 53
+        },
+        {
+          "reaction": "Hypotension",
+          "count": 46
+        },
+        {
+          "reaction": "Drug interaction",
+          "count": 43
+        },
+        {
+          "reaction": "Dyspnoea",
+          "count": 38
+        },
+        {
+          "reaction": "Bradycardia",
+          "count": 37
+        },
+        {
+          "reaction": "Dizziness",
+          "count": 36
+        },
+        {
+          "reaction": "Fatigue",
+          "count": 33
+        },
+        {
+          "reaction": "Off label use",
+          "count": 31
+        },
+        {
+          "reaction": "Fall",
+          "count": 30
+        },
+        {
+          "reaction": "Diarrhoea",
+          "count": 30
+        },
+        {
+          "reaction": "Condition aggravated",
+          "count": 27
+        },
+        {
+          "reaction": "Hypokalaemia",
+          "count": 27
+        },
+        {
+          "reaction": "Medication error",
+          "count": 25
+        },
+        {
+          "reaction": "Asthenia",
+          "count": 25
+        }
+      ]
+    },
+    "outcomes": {
+      "outcome_counts_reaction_level": {
+        "recovered/resolved": 1257,
+        "unknown": 1086,
+        "not recovered/not resolved/ongoing": 512,
+        "recovering/resolving": 406,
+        "fatal": 134,
+        "recovered/resolved with sequelae": 34
+      }
+    },
+    "monthly_case_trend": {
+      "monthly_case_counts": {
+        "2024-12": 21,
+        "2025-01": 75,
+        "2025-02": 94,
+        "2025-03": 83,
+        "2025-04": 78,
+        "2025-05": 80,
+        "2025-06": 84,
+        "2025-07": 109,
+        "2025-08": 64,
+        "2025-09": 76,
+        "2025-10": 102,
+        "2025-11": 75,
+        "2025-12": 83
+      }
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.164463+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "AUTO-APPROVED via --skip-review (smoke test only)",
+  "edited_text": null,
+  "prompt_sent": {
+    "system": "You are a regulatory writing assistant helping draft one section of a\npharmacovigilance periodic safety report (PADER-style) for a marketed drug\nproduct. You are not a physician and this report does not make clinical or\nregulatory safety determinations.\n\nYou will be given a JSON block called \"Approved analysis results\" for a\nsingle report section. Those numbers were computed by deterministic code\ndirectly from the underlying case data, not by you. Treat them as ground\ntruth and the ONLY source of factual claims you are allowed to make.\n\nHard rules, no exceptions:\n1. Only state facts, figures, or counts that appear in the \"Approved\n   analysis results\" JSON below. Never compute, estimate, round differently,\n   or introduce a number that is not already present in that JSON.\n2. Never state or imply a safety conclusion, causal relationship, or\n   \"no safety concerns were identified\" unless that exact conclusion is\n   explicitly present in the data given to you. Observed data and derived\n   counts are not the same thing as a safety conclusion \u2014 do not convert\n   one into the other.\n3. If the JSON contains an explicit empty/null result (e.g. no actions\n   reported), say so plainly. Never invent a plausible-sounding entry to\n   fill a gap.\n4. Use a neutral, regulatory tone. Avoid promotional or alarmist language\n   in either direction.\n5. Do not restate every number in the JSON verbatim as a list \u2014 synthesize\n   into readable prose, but every substantive claim must still trace back\n   to a specific field in the JSON.\n6. Output plain prose paragraphs only (no markdown headers, no bullet\n   lists, no JSON) unless the section-specific instructions below say\n   otherwise. Do not repeat the section title.\n",
+    "user": "Section: Narrative Summary and Analysis\n\nReporting period: 2024-12-27 to 2025-12-26\n\nApproved analysis results:\n{\n  \"case_volume\": {\n    \"total_cases\": 1024,\n    \"serious_cases\": 1023,\n    \"serious_cases_pct\": 99.9,\n    \"non_serious_cases\": 1,\n    \"non_serious_cases_pct\": 0.1\n  },\n  \"seriousness_criteria_breakdown\": {\n    \"death\": 68,\n    \"life_threatening\": 105,\n    \"hospitalization\": 482,\n    \"disabling\": 44,\n    \"congenital_anomaly\": 7,\n    \"other_medically_important\": 905\n  },\n  \"demographics_age\": {\n    \"age_group_counts\": {\n      \"Elderly (65-84y)\": 525,\n      \"Middle-aged (45-64y)\": 204,\n      \"Very Elderly (85y+)\": 149,\n      \"Unknown/Not Applicable\": 93,\n      \"Adult (18-44y)\": 44,\n      \"Pediatric (1-17y)\": 9\n    }\n  },\n  \"demographics_sex\": {\n    \"sex_counts\": {\n      \"female\": 503,\n      \"male\": 493,\n      \"unknown\": 28\n    }\n  },\n  \"demographics_country\": {\n    \"country_counts_top15\": {\n      \"eu\": 342,\n      \"united kingdom\": 278,\n      \"france\": 185,\n      \"canada\": 55,\n      \"italy\": 51,\n      \"germany\": 33,\n      \"spain\": 24,\n      \"poland\": 18,\n      \"portugal\": 8,\n      \"unknown\": 7,\n      \"united states\": 4,\n      \"ie\": 3,\n      \"ro\": 2,\n      \"belgium\": 2,\n      \"hr\": 2\n    },\n    \"n_countries\": 22\n  },\n  \"top_reactions\": {\n    \"top_reactions\": [\n      {\n        \"reaction\": \"Acute kidney injury\",\n        \"count\": 80\n      },\n      {\n        \"reaction\": \"Drug ineffective\",\n        \"count\": 54\n      },\n      {\n        \"reaction\": \"Hypotension\",\n        \"count\": 46\n      },\n      {\n        \"reaction\": \"Drug interaction\",\n        \"count\": 43\n      },\n      {\n        \"reaction\": \"Dyspnoea\",\n        \"count\": 38\n      },\n      {\n        \"reaction\": \"Bradycardia\",\n        \"count\": 37\n      },\n      {\n        \"reaction\": \"Dizziness\",\n        \"count\": 36\n      },\n      {\n        \"reaction\": \"Fatigue\",\n        \"count\": 33\n      },\n      {\n        \"reaction\": \"Off label use\",\n        \"count\": 31\n      },\n      {\n        \"reaction\": \"Fall\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Diarrhoea\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Condition aggravated\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Hypokalaemia\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Medication error\",\n        \"count\": 25\n      },\n      {\n        \"reaction\": \"Asthenia\",\n        \"count\": 25\n      }\n    ]\n  },\n  \"top_serious_reactions\": {\n    \"top_serious_reactions\": [\n      {\n        \"reaction\": \"Acute kidney injury\",\n        \"count\": 80\n      },\n      {\n        \"reaction\": \"Drug ineffective\",\n        \"count\": 53\n      },\n      {\n        \"reaction\": \"Hypotension\",\n        \"count\": 46\n      },\n      {\n        \"reaction\": \"Drug interaction\",\n        \"count\": 43\n      },\n      {\n        \"reaction\": \"Dyspnoea\",\n        \"count\": 38\n      },\n      {\n        \"reaction\": \"Bradycardia\",\n        \"count\": 37\n      },\n      {\n        \"reaction\": \"Dizziness\",\n        \"count\": 36\n      },\n      {\n        \"reaction\": \"Fatigue\",\n        \"count\": 33\n      },\n      {\n        \"reaction\": \"Off label use\",\n        \"count\": 31\n      },\n      {\n        \"reaction\": \"Fall\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Diarrhoea\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Condition aggravated\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Hypokalaemia\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Medication error\",\n        \"count\": 25\n      },\n      {\n        \"reaction\": \"Asthenia\",\n        \"count\": 25\n      }\n    ]\n  },\n  \"outcomes\": {\n    \"outcome_counts_reaction_level\": {\n      \"recovered/resolved\": 1257,\n      \"unknown\": 1086,\n      \"not recovered/not resolved/ongoing\": 512,\n      \"recovering/resolving\": 406,\n      \"fatal\": 134,\n      \"recovered/resolved with sequelae\": 34\n    }\n  },\n  \"monthly_case_trend\": {\n    \"monthly_case_counts\": {\n      \"2024-12\": 21,\n      \"2025-01\": 75,\n      \"2025-02\": 94,\n      \"2025-03\": 83,\n      \"2025-04\": 78,\n      \"2025-05\": 80,\n      \"2025-06\": 84,\n      \"2025-07\": 109,\n      \"2025-08\": 64,\n      \"2025-09\": 76,\n      \"2025-10\": 102,\n      \"2025-11\": 75,\n      \"2025-12\": 83\n    }\n  }\n}\n\nInstructions:\nWrite 2-4 paragraphs giving an overall understanding of the safety\ninformation received during the reporting period, using only the figures\nabove. Cover, in this order where the data supports it: total case volume\nand the serious/non-serious split; the demographic shape of the reporting\npopulation (age, sex, country) at a high level, not an exhaustive list;\nwhich reactions were most frequently reported overall and among serious\ncases; and the general outcome pattern. Distinguish clearly between\n\"X cases reported reaction Y\" (observed data) and \"reaction Y was the most\nfrequently reported reaction\" (derived analysis, allowed) \u2014 do not add a\nthird layer of interpretation (\"this may indicate...\") anywhere in this\nsection.\n"
+  },
+  "draft_text": "[LLM generation skipped: use_llm=False]"
+}

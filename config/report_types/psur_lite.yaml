@@ -1,0 +1,51 @@
+# Version 1 proof-of-generalization: a second report type added as PURE
+# CONFIGURATION. Zero changes to src/analysis.py, src/pipeline.py,
+# src/evidence.py, or src/generate_docx.js were needed to add this.
+#
+# A real PSUR (per ICH E2C(R2)) has additional sections this exercise's
+# dataset can't support (benefit-risk evaluation, signal evaluation
+# against a reference safety information document, action items) — those
+# are intentionally omitted here rather than faked. What IS shown: PSUR's
+# "Summary of Safety Findings" reuses the exact same analyses as PADER's
+# "Narrative Summary" and "Reaction Analysis" sections, and "Cumulative
+# Subject Exposure" reuses case_volume — proving the analysis registry
+# is genuinely report-type-agnostic, not PADER-shaped.
+
+report_type: PSUR_LITE
+display_name: "Periodic Safety Update Report (simplified subset, for generalization demo)"
+regulatory_basis: "ICH E2C(R2) (illustrative subset only — not a complete PSUR)"
+
+sections:
+  - id: reporting_period
+    title: "Reporting Period"
+    requires: [reporting_period, case_volume]
+    generation_mode: template
+    prompt_file: null
+
+  - id: safety_findings_summary
+    title: "Summary of Safety Findings"
+    requires:
+      # identical analysis names to PADER's narrative_summary — same
+      # registry entries, different prompt/framing, different section name.
+      - case_volume
+      - seriousness_criteria_breakdown
+      - top_reactions
+      - top_serious_reactions
+      - outcomes
+    generation_mode: llm
+    prompt_file: prompts/psur_lite/safety_findings_summary.txt
+
+  - id: reaction_analysis
+    title: "Reaction Analysis"
+    requires:
+      - top_reactions
+      - reactions_by_age
+      - reactions_by_sex
+    generation_mode: llm
+    prompt_file: prompts/psur_lite/reaction_analysis.txt
+
+  - id: case_index
+    title: "Case Index / Listing"
+    requires: [case_listing]
+    generation_mode: table
+    prompt_file: null

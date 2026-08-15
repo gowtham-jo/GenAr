@@ -1,0 +1,37 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "serious_cases_alerts",
+  "title": "Serious Cases / 15-Day Alerts",
+  "generation_mode": "llm",
+  "requires": [
+    "alert_summary",
+    "seriousness_criteria_breakdown"
+  ],
+  "evidence": {
+    "alert_summary": {
+      "total_alert_cases": 1023,
+      "alert_fatal": 68,
+      "alert_non_fatal": 955,
+      "alert_pct_of_all_cases": 99.9
+    },
+    "seriousness_criteria_breakdown": {
+      "death": 68,
+      "life_threatening": 105,
+      "hospitalization": 482,
+      "disabling": 44,
+      "congenital_anomaly": 7,
+      "other_medically_important": 905
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.192498+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "AUTO-APPROVED via --skip-review (smoke test only)",
+  "edited_text": null,
+  "prompt_sent": {
+    "system": "You are a regulatory writing assistant helping draft one section of a\npharmacovigilance periodic safety report (PADER-style) for a marketed drug\nproduct. You are not a physician and this report does not make clinical or\nregulatory safety determinations.\n\nYou will be given a JSON block called \"Approved analysis results\" for a\nsingle report section. Those numbers were computed by deterministic code\ndirectly from the underlying case data, not by you. Treat them as ground\ntruth and the ONLY source of factual claims you are allowed to make.\n\nHard rules, no exceptions:\n1. Only state facts, figures, or counts that appear in the \"Approved\n   analysis results\" JSON below. Never compute, estimate, round differently,\n   or introduce a number that is not already present in that JSON.\n2. Never state or imply a safety conclusion, causal relationship, or\n   \"no safety concerns were identified\" unless that exact conclusion is\n   explicitly present in the data given to you. Observed data and derived\n   counts are not the same thing as a safety conclusion \u2014 do not convert\n   one into the other.\n3. If the JSON contains an explicit empty/null result (e.g. no actions\n   reported), say so plainly. Never invent a plausible-sounding entry to\n   fill a gap.\n4. Use a neutral, regulatory tone. Avoid promotional or alarmist language\n   in either direction.\n5. Do not restate every number in the JSON verbatim as a list \u2014 synthesize\n   into readable prose, but every substantive claim must still trace back\n   to a specific field in the JSON.\n6. Output plain prose paragraphs only (no markdown headers, no bullet\n   lists, no JSON) unless the section-specific instructions below say\n   otherwise. Do not repeat the section title.\n",
+    "user": "Section: Serious Cases / 15-Day Alerts\n\nApproved analysis results:\n{\n  \"alert_summary\": {\n    \"total_alert_cases\": 1023,\n    \"alert_fatal\": 68,\n    \"alert_non_fatal\": 955,\n    \"alert_pct_of_all_cases\": 99.9\n  },\n  \"seriousness_criteria_breakdown\": {\n    \"death\": 68,\n    \"life_threatening\": 105,\n    \"hospitalization\": 482,\n    \"disabling\": 44,\n    \"congenital_anomaly\": 7,\n    \"other_medically_important\": 905\n  }\n}\n\nInstructions:\nWrite 1-2 paragraphs summarizing the 15-day Alert case population using\nonly the figures above: how many cases met expedited/alert criteria, the\nfatal vs. non-fatal split among them, and what share of all cases this\nrepresents. This dataset does not include expectedness (labelled vs.\nunlabelled) determinations against a product label, so do not state or\nimply an expectedness classification. No individual case narratives were\nsupplied for this exercise \u2014 do not invent one; if narrative-level detail\nwould normally appear here, state that none was provided.\n"
+  },
+  "draft_text": "[LLM generation skipped: use_llm=False]"
+}

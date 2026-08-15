@@ -1,0 +1,49 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "data_path": "data/Bisoprolol_icsr_sample_1068rows.xlsx",
+  "generated_at": "2026-08-15T12:04:23.258040+00:00",
+  "sections": [
+    {
+      "section_id": "reporting_period",
+      "generation_mode": "template",
+      "status": "approved"
+    },
+    {
+      "section_id": "narrative_summary",
+      "generation_mode": "llm",
+      "status": "pending"
+    },
+    {
+      "section_id": "summary_analysis_cases",
+      "generation_mode": "llm",
+      "status": "pending"
+    },
+    {
+      "section_id": "reaction_analysis",
+      "generation_mode": "llm",
+      "status": "pending"
+    },
+    {
+      "section_id": "serious_cases_alerts",
+      "generation_mode": "llm",
+      "status": "pending"
+    },
+    {
+      "section_id": "trends",
+      "generation_mode": "llm",
+      "status": "pending"
+    },
+    {
+      "section_id": "history_of_actions",
+      "generation_mode": "template",
+      "status": "approved"
+    },
+    {
+      "section_id": "case_index",
+      "generation_mode": "table",
+      "status": "approved"
+    }
+  ],
+  "review_dir": "/home/claude/genar_challenge/output/review/20260815T120421Z"
+}

@@ -1,0 +1,19 @@
+Section: Narrative Summary and Analysis
+
+Reporting period: {{REPORTING_PERIOD}}
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 2-4 paragraphs giving an overall understanding of the safety
+information received during the reporting period, using only the figures
+above. Cover, in this order where the data supports it: total case volume
+and the serious/non-serious split; the demographic shape of the reporting
+population (age, sex, country) at a high level, not an exhaustive list;
+which reactions were most frequently reported overall and among serious
+cases; and the general outcome pattern. Distinguish clearly between
+"X cases reported reaction Y" (observed data) and "reaction Y was the most
+frequently reported reaction" (derived analysis, allowed) — do not add a
+third layer of interpretation ("this may indicate...") anywhere in this
+section.

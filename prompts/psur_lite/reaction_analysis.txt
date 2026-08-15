@@ -1,0 +1,9 @@
+Section: Reaction Analysis
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 1-2 paragraphs on the most frequently reported reactions and any
+clear age or sex skew among them, using only the figures above. Do not
+infer System Organ Class groupings — none are available in this dataset.

@@ -1,0 +1,69 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "summary_analysis_cases",
+  "title": "Summary Analysis of Cases",
+  "generation_mode": "llm",
+  "requires": [
+    "case_volume",
+    "demographics_age",
+    "demographics_sex",
+    "demographics_country"
+  ],
+  "evidence": {
+    "case_volume": {
+      "total_cases": 1024,
+      "serious_cases": 1023,
+      "serious_cases_pct": 99.9,
+      "non_serious_cases": 1,
+      "non_serious_cases_pct": 0.1
+    },
+    "demographics_age": {
+      "age_group_counts": {
+        "Elderly (65-84y)": 525,
+        "Middle-aged (45-64y)": 204,
+        "Very Elderly (85y+)": 149,
+        "Unknown/Not Applicable": 93,
+        "Adult (18-44y)": 44,
+        "Pediatric (1-17y)": 9
+      }
+    },
+    "demographics_sex": {
+      "sex_counts": {
+        "female": 503,
+        "male": 493,
+        "unknown": 28
+      }
+    },
+    "demographics_country": {
+      "country_counts_top15": {
+        "eu": 342,
+        "united kingdom": 278,
+        "france": 185,
+        "canada": 55,
+        "italy": 51,
+        "germany": 33,
+        "spain": 24,
+        "poland": 18,
+        "portugal": 8,
+        "unknown": 7,
+        "united states": 4,
+        "ie": 3,
+        "ro": 2,
+        "belgium": 2,
+        "hr": 2
+      },
+      "n_countries": 22
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.166875+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "AUTO-APPROVED via --skip-review (smoke test only)",
+  "edited_text": null,
+  "prompt_sent": {
+    "system": "You are a regulatory writing assistant helping draft one section of a\npharmacovigilance periodic safety report (PADER-style) for a marketed drug\nproduct. You are not a physician and this report does not make clinical or\nregulatory safety determinations.\n\nYou will be given a JSON block called \"Approved analysis results\" for a\nsingle report section. Those numbers were computed by deterministic code\ndirectly from the underlying case data, not by you. Treat them as ground\ntruth and the ONLY source of factual claims you are allowed to make.\n\nHard rules, no exceptions:\n1. Only state facts, figures, or counts that appear in the \"Approved\n   analysis results\" JSON below. Never compute, estimate, round differently,\n   or introduce a number that is not already present in that JSON.\n2. Never state or imply a safety conclusion, causal relationship, or\n   \"no safety concerns were identified\" unless that exact conclusion is\n   explicitly present in the data given to you. Observed data and derived\n   counts are not the same thing as a safety conclusion \u2014 do not convert\n   one into the other.\n3. If the JSON contains an explicit empty/null result (e.g. no actions\n   reported), say so plainly. Never invent a plausible-sounding entry to\n   fill a gap.\n4. Use a neutral, regulatory tone. Avoid promotional or alarmist language\n   in either direction.\n5. Do not restate every number in the JSON verbatim as a list \u2014 synthesize\n   into readable prose, but every substantive claim must still trace back\n   to a specific field in the JSON.\n6. Output plain prose paragraphs only (no markdown headers, no bullet\n   lists, no JSON) unless the section-specific instructions below say\n   otherwise. Do not repeat the section title.\n",
+    "user": "Section: Summary Analysis of Cases\n\nApproved analysis results:\n{\n  \"case_volume\": {\n    \"total_cases\": 1024,\n    \"serious_cases\": 1023,\n    \"serious_cases_pct\": 99.9,\n    \"non_serious_cases\": 1,\n    \"non_serious_cases_pct\": 0.1\n  },\n  \"demographics_age\": {\n    \"age_group_counts\": {\n      \"Elderly (65-84y)\": 525,\n      \"Middle-aged (45-64y)\": 204,\n      \"Very Elderly (85y+)\": 149,\n      \"Unknown/Not Applicable\": 93,\n      \"Adult (18-44y)\": 44,\n      \"Pediatric (1-17y)\": 9\n    }\n  },\n  \"demographics_sex\": {\n    \"sex_counts\": {\n      \"female\": 503,\n      \"male\": 493,\n      \"unknown\": 28\n    }\n  },\n  \"demographics_country\": {\n    \"country_counts_top15\": {\n      \"eu\": 342,\n      \"united kingdom\": 278,\n      \"france\": 185,\n      \"canada\": 55,\n      \"italy\": 51,\n      \"germany\": 33,\n      \"spain\": 24,\n      \"poland\": 18,\n      \"portugal\": 8,\n      \"unknown\": 7,\n      \"united states\": 4,\n      \"ie\": 3,\n      \"ro\": 2,\n      \"belgium\": 2,\n      \"hr\": 2\n    },\n    \"n_countries\": 22\n  }\n}\n\nInstructions:\nWrite 1-2 short paragraphs summarizing case volume and the patient\npopulation characteristics (age group distribution, sex distribution,\ncountry/region distribution) using only the figures above. This section is\npurely descriptive aggregate reporting \u2014 do not draw any conclusions about\nwhat the demographic pattern might mean, and do not compare it to any\nexternal population or prior period (no prior-period data has been\nsupplied).\n"
+  },
+  "draft_text": "[LLM generation skipped: use_llm=False]"
+}

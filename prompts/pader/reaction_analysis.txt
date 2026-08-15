@@ -1,0 +1,16 @@
+Section: Reaction / Adverse Event Analysis
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 2-3 paragraphs analyzing the reported adverse reactions using only
+the figures above. Cover the most frequently reported reactions overall,
+the most frequently reported reactions among serious cases specifically,
+and any clear pattern by age group or sex for the top reactions shown
+(only where the breakdown data actually shows a clear skew — do not force
+a pattern claim if the counts are roughly even). No System Organ Class
+grouping is available in this dataset; if you would naturally reach for
+one, note plainly that SOC-level grouping is not available rather than
+inferring or approximating one. Report reactions at the individual
+MedDRA Preferred Term level only.

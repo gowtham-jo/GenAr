@@ -1,0 +1,30 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "reporting_period",
+  "title": "Reporting Period",
+  "generation_mode": "template",
+  "requires": [
+    "reporting_period",
+    "case_volume"
+  ],
+  "evidence": {
+    "reporting_period": {
+      "period_start": "2024-12-27",
+      "period_end": "2025-12-26"
+    },
+    "case_volume": {
+      "total_cases": 1024,
+      "serious_cases": 1023,
+      "serious_cases_pct": 99.9,
+      "non_serious_cases": 1,
+      "non_serious_cases_pct": 0.1
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.148496+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "Auto-approved: deterministic template output, no LLM involved.",
+  "edited_text": null,
+  "draft_text": "Product: Bisoprolol\nReport Type: PADER (simplified, per this exercise)\nReporting Period: 2024-12-27 to 2025-12-26\nTotal cases in period: 1024"
+}

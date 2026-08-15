@@ -1,0 +1,36 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "model": null,
+  "data_file": "Bisoprolol_icsr_sample_1068rows.xlsx",
+  "data_file_hash": "484a30e5ab9955b8",
+  "report_config_hash": "abe5645448cd7639",
+  "analysis_function_hashes": {
+    "case_volume": "21b04eb604d1b53c",
+    "seriousness_criteria_breakdown": "d951fce3b20322b8",
+    "alert_summary": "d6fd0cb1bb7c92aa",
+    "demographics_age": "099e797a3748fd39",
+    "demographics_sex": "fe1b195dc2dd1689",
+    "demographics_country": "4c02b5a09d474d99",
+    "top_reactions": "0ea7de9271e1af95",
+    "top_serious_reactions": "948d66b289d5149f",
+    "reactions_by_age": "d6e358da3f484cb7",
+    "reactions_by_sex": "11546319fc3493aa",
+    "outcomes": "f30c569045edada9",
+    "monthly_case_trend": "cb3dc58f66b9dbca",
+    "monthly_reaction_trend": "02d8191f6eedc946",
+    "reporting_period": "e18991cc88ee99f1",
+    "case_listing": "1230b590d32195db",
+    "history_of_actions": "cb12fe5aa6f8e171"
+  },
+  "prompt_file_hashes": {
+    "prompts/system_prompt.txt": "3e5b69829dbc79bc",
+    "prompts/pader/trends.txt": "183313500080e480",
+    "prompts/pader/reaction_analysis.txt": "31ee37a7cb850e14",
+    "prompts/pader/summary_analysis_cases.txt": "e4a88736956767d1",
+    "prompts/pader/serious_cases_alerts.txt": "406360d5211b2883",
+    "prompts/pader/narrative_summary.txt": "88637d1c39c4a7fd",
+    "prompts/psur_lite/reaction_analysis.txt": "92f0a2de5c957e52",
+    "prompts/psur_lite/safety_findings_summary.txt": "fca25683b10a4a74"
+  }
+}

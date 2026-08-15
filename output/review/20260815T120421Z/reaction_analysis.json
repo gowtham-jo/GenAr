@@ -1,0 +1,306 @@
+{
+  "run_id": "20260815T120421Z",
+  "report_type": "pader",
+  "section_id": "reaction_analysis",
+  "title": "Reaction / Adverse Event Analysis",
+  "generation_mode": "llm",
+  "requires": [
+    "top_reactions",
+    "top_serious_reactions",
+    "reactions_by_age",
+    "reactions_by_sex",
+    "monthly_reaction_trend"
+  ],
+  "evidence": {
+    "top_reactions": {
+      "top_reactions": [
+        {
+          "reaction": "Acute kidney injury",
+          "count": 80
+        },
+        {
+          "reaction": "Drug ineffective",
+          "count": 54
+        },
+        {
+          "reaction": "Hypotension",
+          "count": 46
+        },
+        {
+          "reaction": "Drug interaction",
+          "count": 43
+        },
+        {
+          "reaction": "Dyspnoea",
+          "count": 38
+        },
+        {
+          "reaction": "Bradycardia",
+          "count": 37
+        },
+        {
+          "reaction": "Dizziness",
+          "count": 36
+        },
+        {
+          "reaction": "Fatigue",
+          "count": 33
+        },
+        {
+          "reaction": "Off label use",
+          "count": 31
+        },
+        {
+          "reaction": "Fall",
+          "count": 30
+        },
+        {
+          "reaction": "Diarrhoea",
+          "count": 30
+        },
+        {
+          "reaction": "Condition aggravated",
+          "count": 27
+        },
+        {
+          "reaction": "Hypokalaemia",
+          "count": 27
+        },
+        {
+          "reaction": "Medication error",
+          "count": 25
+        },
+        {
+          "reaction": "Asthenia",
+          "count": 25
+        }
+      ]
+    },
+    "top_serious_reactions": {
+      "top_serious_reactions": [
+        {
+          "reaction": "Acute kidney injury",
+          "count": 80
+        },
+        {
+          "reaction": "Drug ineffective",
+          "count": 53
+        },
+        {
+          "reaction": "Hypotension",
+          "count": 46
+        },
+        {
+          "reaction": "Drug interaction",
+          "count": 43
+        },
+        {
+          "reaction": "Dyspnoea",
+          "count": 38
+        },
+        {
+          "reaction": "Bradycardia",
+          "count": 37
+        },
+        {
+          "reaction": "Dizziness",
+          "count": 36
+        },
+        {
+          "reaction": "Fatigue",
+          "count": 33
+        },
+        {
+          "reaction": "Off label use",
+          "count": 31
+        },
+        {
+          "reaction": "Fall",
+          "count": 30
+        },
+        {
+          "reaction": "Diarrhoea",
+          "count": 30
+        },
+        {
+          "reaction": "Condition aggravated",
+          "count": 27
+        },
+        {
+          "reaction": "Hypokalaemia",
+          "count": 27
+        },
+        {
+          "reaction": "Medication error",
+          "count": 25
+        },
+        {
+          "reaction": "Asthenia",
+          "count": 25
+        }
+      ]
+    },
+    "reactions_by_age": {
+      "reactions_by_age_group": {
+        "Acute kidney injury": {
+          "Adult (18-44y)": 3,
+          "Elderly (65-84y)": 52,
+          "Middle-aged (45-64y)": 14,
+          "Pediatric (1-17y)": 0,
+          "Unknown/Not Applicable": 1,
+          "Very Elderly (85y+)": 10
+        },
+        "Drug ineffective": {
+          "Adult (18-44y)": 5,
+          "Elderly (65-84y)": 19,
+          "Middle-aged (45-64y)": 20,
+          "Pediatric (1-17y)": 4,
+          "Unknown/Not Applicable": 3,
+          "Very Elderly (85y+)": 3
+        },
+        "Drug interaction": {
+          "Adult (18-44y)": 0,
+          "Elderly (65-84y)": 24,
+          "Middle-aged (45-64y)": 11,
+          "Pediatric (1-17y)": 0,
+          "Unknown/Not Applicable": 3,
+          "Very Elderly (85y+)": 5
+        },
+        "Dyspnoea": {
+          "Adult (18-44y)": 0,
+          "Elderly (65-84y)": 22,
+          "Middle-aged (45-64y)": 8,
+          "Pediatric (1-17y)": 0,
+          "Unknown/Not Applicable": 2,
+          "Very Elderly (85y+)": 6
+        },
+        "Hypotension": {
+          "Adult (18-44y)": 2,
+          "Elderly (65-84y)": 21,
+          "Middle-aged (45-64y)": 7,
+          "Pediatric (1-17y)": 0,
+          "Unknown/Not Applicable": 2,
+          "Very Elderly (85y+)": 14
+        }
+      }
+    },
+    "reactions_by_sex": {
+      "reactions_by_sex": {
+        "Acute kidney injury": {
+          "female": 32,
+          "male": 45,
+          "unknown": 3
+        },
+        "Drug ineffective": {
+          "female": 26,
+          "male": 27,
+          "unknown": 1
+        },
+        "Drug interaction": {
+          "female": 22,
+          "male": 21,
+          "unknown": 0
+        },
+        "Dyspnoea": {
+          "female": 14,
+          "male": 22,
+          "unknown": 2
+        },
+        "Hypotension": {
+          "female": 22,
+          "male": 22,
+          "unknown": 2
+        }
+      }
+    },
+    "monthly_reaction_trend": {
+      "monthly_reaction_counts": {
+        "Acute kidney injury": {
+          "2024-12": 1,
+          "2025-01": 9,
+          "2025-02": 7,
+          "2025-03": 9,
+          "2025-04": 7,
+          "2025-05": 7,
+          "2025-06": 8,
+          "2025-07": 4,
+          "2025-08": 9,
+          "2025-09": 5,
+          "2025-10": 7,
+          "2025-11": 2,
+          "2025-12": 5
+        },
+        "Drug ineffective": {
+          "2024-12": 1,
+          "2025-01": 3,
+          "2025-02": 7,
+          "2025-03": 2,
+          "2025-04": 3,
+          "2025-05": 2,
+          "2025-06": 7,
+          "2025-07": 6,
+          "2025-08": 10,
+          "2025-09": 6,
+          "2025-10": 1,
+          "2025-11": 5,
+          "2025-12": 1
+        },
+        "Drug interaction": {
+          "2024-12": 1,
+          "2025-01": 2,
+          "2025-02": 3,
+          "2025-03": 6,
+          "2025-04": 4,
+          "2025-05": 5,
+          "2025-06": 1,
+          "2025-07": 5,
+          "2025-08": 3,
+          "2025-09": 3,
+          "2025-10": 3,
+          "2025-11": 2,
+          "2025-12": 5
+        },
+        "Dyspnoea": {
+          "2024-12": 1,
+          "2025-01": 2,
+          "2025-02": 0,
+          "2025-03": 4,
+          "2025-04": 3,
+          "2025-05": 2,
+          "2025-06": 4,
+          "2025-07": 3,
+          "2025-08": 6,
+          "2025-09": 4,
+          "2025-10": 5,
+          "2025-11": 2,
+          "2025-12": 2
+        },
+        "Hypotension": {
+          "2024-12": 0,
+          "2025-01": 3,
+          "2025-02": 3,
+          "2025-03": 3,
+          "2025-04": 5,
+          "2025-05": 4,
+          "2025-06": 3,
+          "2025-07": 3,
+          "2025-08": 8,
+          "2025-09": 4,
+          "2025-10": 3,
+          "2025-11": 6,
+          "2025-12": 1
+        }
+      }
+    }
+  },
+  "generated_at": "2026-08-15T12:04:23.188104+00:00",
+  "model": null,
+  "status": "approved",
+  "reviewer_comment": "AUTO-APPROVED via --skip-review (smoke test only)",
+  "edited_text": null,
+  "prompt_sent": {
+    "system": "You are a regulatory writing assistant helping draft one section of a\npharmacovigilance periodic safety report (PADER-style) for a marketed drug\nproduct. You are not a physician and this report does not make clinical or\nregulatory safety determinations.\n\nYou will be given a JSON block called \"Approved analysis results\" for a\nsingle report section. Those numbers were computed by deterministic code\ndirectly from the underlying case data, not by you. Treat them as ground\ntruth and the ONLY source of factual claims you are allowed to make.\n\nHard rules, no exceptions:\n1. Only state facts, figures, or counts that appear in the \"Approved\n   analysis results\" JSON below. Never compute, estimate, round differently,\n   or introduce a number that is not already present in that JSON.\n2. Never state or imply a safety conclusion, causal relationship, or\n   \"no safety concerns were identified\" unless that exact conclusion is\n   explicitly present in the data given to you. Observed data and derived\n   counts are not the same thing as a safety conclusion \u2014 do not convert\n   one into the other.\n3. If the JSON contains an explicit empty/null result (e.g. no actions\n   reported), say so plainly. Never invent a plausible-sounding entry to\n   fill a gap.\n4. Use a neutral, regulatory tone. Avoid promotional or alarmist language\n   in either direction.\n5. Do not restate every number in the JSON verbatim as a list \u2014 synthesize\n   into readable prose, but every substantive claim must still trace back\n   to a specific field in the JSON.\n6. Output plain prose paragraphs only (no markdown headers, no bullet\n   lists, no JSON) unless the section-specific instructions below say\n   otherwise. Do not repeat the section title.\n",
+    "user": "Section: Reaction / Adverse Event Analysis\n\nApproved analysis results:\n{\n  \"top_reactions\": {\n    \"top_reactions\": [\n      {\n        \"reaction\": \"Acute kidney injury\",\n        \"count\": 80\n      },\n      {\n        \"reaction\": \"Drug ineffective\",\n        \"count\": 54\n      },\n      {\n        \"reaction\": \"Hypotension\",\n        \"count\": 46\n      },\n      {\n        \"reaction\": \"Drug interaction\",\n        \"count\": 43\n      },\n      {\n        \"reaction\": \"Dyspnoea\",\n        \"count\": 38\n      },\n      {\n        \"reaction\": \"Bradycardia\",\n        \"count\": 37\n      },\n      {\n        \"reaction\": \"Dizziness\",\n        \"count\": 36\n      },\n      {\n        \"reaction\": \"Fatigue\",\n        \"count\": 33\n      },\n      {\n        \"reaction\": \"Off label use\",\n        \"count\": 31\n      },\n      {\n        \"reaction\": \"Fall\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Diarrhoea\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Condition aggravated\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Hypokalaemia\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Medication error\",\n        \"count\": 25\n      },\n      {\n        \"reaction\": \"Asthenia\",\n        \"count\": 25\n      }\n    ]\n  },\n  \"top_serious_reactions\": {\n    \"top_serious_reactions\": [\n      {\n        \"reaction\": \"Acute kidney injury\",\n        \"count\": 80\n      },\n      {\n        \"reaction\": \"Drug ineffective\",\n        \"count\": 53\n      },\n      {\n        \"reaction\": \"Hypotension\",\n        \"count\": 46\n      },\n      {\n        \"reaction\": \"Drug interaction\",\n        \"count\": 43\n      },\n      {\n        \"reaction\": \"Dyspnoea\",\n        \"count\": 38\n      },\n      {\n        \"reaction\": \"Bradycardia\",\n        \"count\": 37\n      },\n      {\n        \"reaction\": \"Dizziness\",\n        \"count\": 36\n      },\n      {\n        \"reaction\": \"Fatigue\",\n        \"count\": 33\n      },\n      {\n        \"reaction\": \"Off label use\",\n        \"count\": 31\n      },\n      {\n        \"reaction\": \"Fall\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Diarrhoea\",\n        \"count\": 30\n      },\n      {\n        \"reaction\": \"Condition aggravated\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Hypokalaemia\",\n        \"count\": 27\n      },\n      {\n        \"reaction\": \"Medication error\",\n        \"count\": 25\n      },\n      {\n        \"reaction\": \"Asthenia\",\n        \"count\": 25\n      }\n    ]\n  },\n  \"reactions_by_age\": {\n    \"reactions_by_age_group\": {\n      \"Acute kidney injury\": {\n        \"Adult (18-44y)\": 3,\n        \"Elderly (65-84y)\": 52,\n        \"Middle-aged (45-64y)\": 14,\n        \"Pediatric (1-17y)\": 0,\n        \"Unknown/Not Applicable\": 1,\n        \"Very Elderly (85y+)\": 10\n      },\n      \"Drug ineffective\": {\n        \"Adult (18-44y)\": 5,\n        \"Elderly (65-84y)\": 19,\n        \"Middle-aged (45-64y)\": 20,\n        \"Pediatric (1-17y)\": 4,\n        \"Unknown/Not Applicable\": 3,\n        \"Very Elderly (85y+)\": 3\n      },\n      \"Drug interaction\": {\n        \"Adult (18-44y)\": 0,\n        \"Elderly (65-84y)\": 24,\n        \"Middle-aged (45-64y)\": 11,\n        \"Pediatric (1-17y)\": 0,\n        \"Unknown/Not Applicable\": 3,\n        \"Very Elderly (85y+)\": 5\n      },\n      \"Dyspnoea\": {\n        \"Adult (18-44y)\": 0,\n        \"Elderly (65-84y)\": 22,\n        \"Middle-aged (45-64y)\": 8,\n        \"Pediatric (1-17y)\": 0,\n        \"Unknown/Not Applicable\": 2,\n        \"Very Elderly (85y+)\": 6\n      },\n      \"Hypotension\": {\n        \"Adult (18-44y)\": 2,\n        \"Elderly (65-84y)\": 21,\n        \"Middle-aged (45-64y)\": 7,\n        \"Pediatric (1-17y)\": 0,\n        \"Unknown/Not Applicable\": 2,\n        \"Very Elderly (85y+)\": 14\n      }\n    }\n  },\n  \"reactions_by_sex\": {\n    \"reactions_by_sex\": {\n      \"Acute kidney injury\": {\n        \"female\": 32,\n        \"male\": 45,\n        \"unknown\": 3\n      },\n      \"Drug ineffective\": {\n        \"female\": 26,\n        \"male\": 27,\n        \"unknown\": 1\n      },\n      \"Drug interaction\": {\n        \"female\": 22,\n        \"male\": 21,\n        \"unknown\": 0\n      },\n      \"Dyspnoea\": {\n        \"female\": 14,\n        \"male\": 22,\n        \"unknown\": 2\n      },\n      \"Hypotension\": {\n        \"female\": 22,\n        \"male\": 22,\n        \"unknown\": 2\n      }\n    }\n  },\n  \"monthly_reaction_trend\": {\n    \"monthly_reaction_counts\": {\n      \"Acute kidney injury\": {\n        \"2024-12\": 1,\n        \"2025-01\": 9,\n        \"2025-02\": 7,\n        \"2025-03\": 9,\n        \"2025-04\": 7,\n        \"2025-05\": 7,\n        \"2025-06\": 8,\n        \"2025-07\": 4,\n        \"2025-08\": 9,\n        \"2025-09\": 5,\n        \"2025-10\": 7,\n        \"2025-11\": 2,\n        \"2025-12\": 5\n      },\n      \"Drug ineffective\": {\n        \"2024-12\": 1,\n        \"2025-01\": 3,\n        \"2025-02\": 7,\n        \"2025-03\": 2,\n        \"2025-04\": 3,\n        \"2025-05\": 2,\n        \"2025-06\": 7,\n        \"2025-07\": 6,\n        \"2025-08\": 10,\n        \"2025-09\": 6,\n        \"2025-10\": 1,\n        \"2025-11\": 5,\n        \"2025-12\": 1\n      },\n      \"Drug interaction\": {\n        \"2024-12\": 1,\n        \"2025-01\": 2,\n        \"2025-02\": 3,\n        \"2025-03\": 6,\n        \"2025-04\": 4,\n        \"2025-05\": 5,\n        \"2025-06\": 1,\n        \"2025-07\": 5,\n        \"2025-08\": 3,\n        \"2025-09\": 3,\n        \"2025-10\": 3,\n        \"2025-11\": 2,\n        \"2025-12\": 5\n      },\n      \"Dyspnoea\": {\n        \"2024-12\": 1,\n        \"2025-01\": 2,\n        \"2025-02\": 0,\n        \"2025-03\": 4,\n        \"2025-04\": 3,\n        \"2025-05\": 2,\n        \"2025-06\": 4,\n        \"2025-07\": 3,\n        \"2025-08\": 6,\n        \"2025-09\": 4,\n        \"2025-10\": 5,\n        \"2025-11\": 2,\n        \"2025-12\": 2\n      },\n      \"Hypotension\": {\n        \"2024-12\": 0,\n        \"2025-01\": 3,\n        \"2025-02\": 3,\n        \"2025-03\": 3,\n        \"2025-04\": 5,\n        \"2025-05\": 4,\n        \"2025-06\": 3,\n        \"2025-07\": 3,\n        \"2025-08\": 8,\n        \"2025-09\": 4,\n        \"2025-10\": 3,\n        \"2025-11\": 6,\n        \"2025-12\": 1\n      }\n    }\n  }\n}\n\nInstructions:\nWrite 2-3 paragraphs analyzing the reported adverse reactions using only\nthe figures above. Cover the most frequently reported reactions overall,\nthe most frequently reported reactions among serious cases specifically,\nand any clear pattern by age group or sex for the top reactions shown\n(only where the breakdown data actually shows a clear skew \u2014 do not force\na pattern claim if the counts are roughly even). No System Organ Class\ngrouping is available in this dataset; if you would naturally reach for\none, note plainly that SOC-level grouping is not available rather than\ninferring or approximating one. Report reactions at the individual\nMedDRA Preferred Term level only.\n"
+  },
+  "draft_text": "[LLM generation skipped: use_llm=False]"
+}

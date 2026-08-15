@@ -1,0 +1,68 @@
+{
+  "run_id": "20260815T120421Z",
+  "n_sections_evaluated": 5,
+  "n_sections_needing_attention": 0,
+  "sections_needing_attention": [],
+  "results": [
+    {
+      "section_id": "case_index",
+      "skipped": true,
+      "reason": "not an LLM-generated text section"
+    },
+    {
+      "section_id": "history_of_actions",
+      "skipped": true,
+      "reason": "not an LLM-generated text section"
+    },
+    {
+      "section_id": "narrative_summary",
+      "skipped": false,
+      "n_numbers_in_text": 0,
+      "n_ungrounded_numbers": 0,
+      "ungrounded_numbers": [],
+      "forbidden_language_hits": [],
+      "needs_human_attention": false
+    },
+    {
+      "section_id": "reaction_analysis",
+      "skipped": false,
+      "n_numbers_in_text": 0,
+      "n_ungrounded_numbers": 0,
+      "ungrounded_numbers": [],
+      "forbidden_language_hits": [],
+      "needs_human_attention": false
+    },
+    {
+      "section_id": "reporting_period",
+      "skipped": true,
+      "reason": "not an LLM-generated text section"
+    },
+    {
+      "section_id": "serious_cases_alerts",
+      "skipped": false,
+      "n_numbers_in_text": 0,
+      "n_ungrounded_numbers": 0,
+      "ungrounded_numbers": [],
+      "forbidden_language_hits": [],
+      "needs_human_attention": false
+    },
+    {
+      "section_id": "summary_analysis_cases",
+      "skipped": false,
+      "n_numbers_in_text": 0,
+      "n_ungrounded_numbers": 0,
+      "ungrounded_numbers": [],
+      "forbidden_language_hits": [],
+      "needs_human_attention": false
+    },
+    {
+      "section_id": "trends",
+      "skipped": false,
+      "n_numbers_in_text": 0,
+      "n_ungrounded_numbers": 0,
+      "ungrounded_numbers": [],
+      "forbidden_language_hits": [],
+      "needs_human_attention": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Section: Serious Cases / 15-Day Alerts
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 1-2 paragraphs summarizing the 15-day Alert case population using
+only the figures above: how many cases met expedited/alert criteria, the
+fatal vs. non-fatal split among them, and what share of all cases this
+represents. This dataset does not include expectedness (labelled vs.
+unlabelled) determinations against a product label, so do not state or
+imply an expectedness classification. No individual case narratives were
+supplied for this exercise — do not invent one; if narrative-level detail
+would normally appear here, state that none was provided.

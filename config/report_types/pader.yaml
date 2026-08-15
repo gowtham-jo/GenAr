@@ -1,0 +1,93 @@
+# Report type definition for a simplified PADER.
+#
+# This file is the whole point of the "generalization" requirement: a new
+# report type (PSUR, PBRER, DSUR...) is added by writing a new YAML file
+# like this one plus its prompt files — NOT by touching src/. Sections
+# declare which named analyses (from src/analysis.py's registry) they need;
+# the pipeline resolves those, and nothing else, into each section's
+# evidence packet.
+#
+# generation_mode:
+#   "llm"      -> analysis results get assembled into a scoped prompt and
+#                 sent to Claude for narrative generation
+#   "template" -> filled directly from analysis results with an f-string,
+#                 no LLM call (used where the content is a fixed statement
+#                 or pure header data — an LLM adds risk, not value, here)
+#   "table"    -> rendered straight into a DOCX table from analysis
+#                 results, no prose generation at all
+
+report_type: PADER
+display_name: "Periodic Adverse Drug Experience Report"
+regulatory_basis: "21 CFR 314.80(c)(2) (simplified for this exercise)"
+
+sections:
+  - id: reporting_period
+    title: "Reporting Period"
+    requires: [reporting_period, case_volume]
+    generation_mode: template
+    prompt_file: null
+
+  - id: narrative_summary
+    title: "Narrative Summary and Analysis"
+    requires:
+      - case_volume
+      - seriousness_criteria_breakdown
+      - demographics_age
+      - demographics_sex
+      - demographics_country
+      - top_reactions
+      - top_serious_reactions
+      - outcomes
+      - monthly_case_trend
+    generation_mode: llm
+    prompt_file: prompts/pader/narrative_summary.txt
+
+  - id: summary_analysis_cases
+    title: "Summary Analysis of Cases"
+    requires:
+      - case_volume
+      - demographics_age
+      - demographics_sex
+      - demographics_country
+    generation_mode: llm
+    prompt_file: prompts/pader/summary_analysis_cases.txt
+
+  - id: reaction_analysis
+    title: "Reaction / Adverse Event Analysis"
+    requires:
+      - top_reactions
+      - top_serious_reactions
+      - reactions_by_age
+      - reactions_by_sex
+      - monthly_reaction_trend
+    generation_mode: llm
+    prompt_file: prompts/pader/reaction_analysis.txt
+
+  - id: serious_cases_alerts
+    title: "Serious Cases / 15-Day Alerts"
+    requires:
+      - alert_summary
+      - seriousness_criteria_breakdown
+    generation_mode: llm
+    prompt_file: prompts/pader/serious_cases_alerts.txt
+
+  - id: trends
+    title: "Trends and Important Observations"
+    requires:
+      - monthly_case_trend
+      - monthly_reaction_trend
+      - demographics_country
+    generation_mode: llm
+    prompt_file: prompts/pader/trends.txt
+
+  - id: history_of_actions
+    title: "History of Actions"
+    requires: [history_of_actions]
+    generation_mode: template
+    prompt_file: null
+
+  - id: case_index
+    title: "Case Index / Listing"
+    requires: [case_listing]
+    generation_mode: table
+    prompt_file: null

@@ -1,0 +1,13 @@
+Section: Summary Analysis of Cases
+
+Approved analysis results:
+{{EVIDENCE_JSON}}
+
+Instructions:
+Write 1-2 short paragraphs summarizing case volume and the patient
+population characteristics (age group distribution, sex distribution,
+country/region distribution) using only the figures above. This section is
+purely descriptive aggregate reporting — do not draw any conclusions about
+what the demographic pattern might mean, and do not compare it to any
+external population or prior period (no prior-period data has been
+supplied).

@@ -1,0 +1,18 @@
+{
+  "n_raw_rows": 1068,
+  "n_unique_case_ids": 1024,
+  "n_versioned_cases": 41,
+  "n_case_version_rows_dropped": 0,
+  "missing_required_columns": [],
+  "rows_missing_reaction_data": 0,
+  "reaction_outcome_length_mismatches": 6,
+  "rows_missing_age": 91,
+  "rows_missing_sex": 30,
+  "rows_missing_country": 7,
+  "date_min": "2024-12-27",
+  "date_max": "2025-12-26",
+  "notes": [
+    "1068 raw rows -> 1024 unique case IDs (41 cases have multiple report versions; latest version kept as authoritative per case).",
+    "6 rows have mismatched reaction/outcome list lengths \u2014 reaction-level rows for these cases fall back to 'outcome unknown' rather than misaligning data."
+  ]
+}
